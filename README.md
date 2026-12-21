@@ -5,7 +5,7 @@
 
 <!-- DYNAMIC TYPING BANNER -->
 <a href="https://github.com/Talha-Edge">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=1000&color=E4E4E7&center=true&vCenter=true&width=680&lines=AI+%2F+Machine+Learning+Engineer+%26+Computer+Vision;BS+Computer+Science+%40+University+of+Sargodha;Deepfake+Forensics+•+CNNs+•+TensorFlow+%26+OpenCV;Building+Intelligent+Platforms+%26+Systems-Level+Software" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=1000&color=E4E4E7&center=true&vCenter=true&width=680&lines=AI+%2F+Machine+Learning+Engineer+%26+Computer+Vision;BS+Computer+Science+%40+University+of+Sargodha;Deepfake+Forensics+%E2%80%A2+CNNs+%E2%80%A2+TensorFlow+%26+OpenCV;Building+Intelligent+Platforms+%26+Systems-Level+Software" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -97,40 +97,42 @@ Computer Science undergraduate specializing in **AI/ML**, **Deep Learning**, and
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 / <a href="https://github.com/Talha-Edge">Deepfake Detection System</a></h3>
+      <h3>01 / <a href="https://github.com/Talha-Edge/deepfake-detection">Deepfake Detection System</a></h3>
       <p><b>AI-Powered Video Forensics & Face Authenticity Classifier</b></p>
       <ul>
-        <li>Trained a custom <b>CNN in TensorFlow/Keras</b> achieving <b>70% accuracy</b> across a 10,000-image Kaggle dataset (5,000 real / 5,000 fake swapped & warped faces).</li>
-        <li>Built an automated video face-harvesting pipeline utilizing <b>OpenCV Haar Cascades</b> with sliding-window localization.</li>
-        <li>Extracted deep biological and forensic indicators using <b>RGB channel splitting, Canny edge detection</b>, and <b>Laplacian variance analysis</b>.</li>
-        <li>Wrapped the neural network into an interactive <b>Flask web application</b> delivering real-time frame-by-frame REAL/FAKE classifications.</li>
+        <li>Built a hybrid video deepfake detector that samples up to <b>32 frames</b> per video and extracts a <b>14-dimensional behavioural + image-quality feature vector</b> from <b>InsightFace 106-point facial landmarks</b>.</li>
+        <li>Engineered biometric descriptors — <b>EAR, MAR, facial symmetry, blink rate and inter-ocular distance variance</b> — fused with <b>EfficientNetB0 + BiLSTM</b> spatial-temporal frame embeddings in a multi-input <b>TensorFlow/Keras</b> model.</li>
+        <li>Added quality-aware signals (<b>brightness, contrast, Laplacian variance</b>) and adaptive frame sampling for short, medium and long videos.</li>
+        <li>Served the model through an interactive <b>Flask web app (DeepShield)</b> with drag-and-drop video upload and REAL/FAKE confidence scoring.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/TensorFlow-18181b?style=flat-square&logo=tensorflow&logoColor=white&labelColor=09090b" />
+        <img src="https://img.shields.io/badge/InsightFace-18181b?style=flat-square&logoColor=white&labelColor=09090b" />
         <img src="https://img.shields.io/badge/OpenCV-18181b?style=flat-square&logo=opencv&logoColor=white&labelColor=09090b" />
         <img src="https://img.shields.io/badge/Flask-18181b?style=flat-square&logo=flask&logoColor=white&labelColor=09090b" />
         <img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=white&labelColor=09090b" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>02 / <a href="https://github.com/salman2565dev/FYP">Automated Cloud Deployment Platform (FYP)</a></h3>
-      <p><b>AI/ML Lead • Intelligent Private Cloud & Server Orchestration</b></p>
+      <h3>02 / <a href="https://github.com/salman2565dev/FYP">OmniStack — AI-Integrated Cloud Deployment Platform (FYP)</a></h3>
+      <p><b>AI/ML Lead • Self-Hosted Private-Server PaaS ("Coolify + AI Ops")</b></p>
       <ul>
-        <li>Leading the <b>AI/ML Track</b> for a two-person Final Year Project building an autonomous server deployment and monitoring system.</li>
-        <li>Engineered <b>predictive time-series forecasting models</b> for proactive cloud traffic auto-scaling under fluctuating workloads.</li>
-        <li>Implemented <b>anomaly detection algorithms</b> analyzing file-system behavioral telemetry for zero-day ransomware interception.</li>
-        <li>Integrated AI models with containerized <b>Docker</b> environments and automated CI/CD pipeline triggers.</li>
+        <li>Leading the <b>AI/ML Track</b> for a two-person Final Year Project: a self-hosted platform that deploys GitHub apps over <b>SSH, Docker and Traefik</b>.</li>
+        <li>Built an unsupervised <b>Isolation Forest anomaly detector</b> over live Docker telemetry (CPU %, memory %, restarts, network I/O), validated with controlled fault injection.</li>
+        <li>Designed a <b>dual-layer AI Ops Copilot</b>: a zero-cost regex diagnostic engine for common container errors plus an <b>LLM tool-calling agent</b> for natural-language operations.</li>
+        <li>Integrated the AI services with a <b>NestJS + React</b> dashboard, live deployment logs and containerized <b>Docker Compose</b> infrastructure.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Machine%20Learning-18181b?style=flat-square&logoColor=white&labelColor=09090b" />
+        <img src="https://img.shields.io/badge/Isolation%20Forest-18181b?style=flat-square&logoColor=white&labelColor=09090b" />
         <img src="https://img.shields.io/badge/Anomaly%20Detection-18181b?style=flat-square&logoColor=white&labelColor=09090b" />
-        <img src="https://img.shields.io/badge/Time--Series-18181b?style=flat-square&logoColor=white&labelColor=09090b" />
-        <img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=white&labelColor=09090b" />
+        <img src="https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker&logoColor=white&labelColor=09090b" />
+        <img src="https://img.shields.io/badge/NestJS-18181b?style=flat-square&logo=nestjs&logoColor=white&labelColor=09090b" />
+        <img src="https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=white&labelColor=09090b" />
       </p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="100%" colspan="2" valign="top">
       <h3>03 / <a href="https://github.com/Talha-Edge/lvcs">LVCS — Lightweight Version Control</a></h3>
       <p><b>Systems Programming • Built in Pure Python</b></p>
       <ul>
@@ -142,21 +144,6 @@ Computer Science undergraduate specializing in **AI/ML**, **Deep Learning**, and
         <img src="https://img.shields.io/badge/Python%20Core-18181b?style=flat-square&logo=python&logoColor=white&labelColor=09090b" />
         <img src="https://img.shields.io/badge/Systems%20Dev-18181b?style=flat-square&logoColor=white&labelColor=09090b" />
         <img src="https://img.shields.io/badge/CLI%20Tooling-18181b?style=flat-square&logo=gnubash&logoColor=white&labelColor=09090b" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 / <a href="https://github.com/Talha-Edge">Machine Learning Engineering Portfolio</a></h3>
-      <p><b>CampusX 100 Days of ML • 6+ Production-Grade Pipelines</b></p>
-      <ul>
-        <li>Developed 6+ end-to-end predictive pipelines across diverse Kaggle benchmarks spanning classification, regression, and clustering.</li>
-        <li>Applied disciplined data preparation: StandardScaler, RobustScaler, One-Hot Encoding, and Imputation pipelines in Scikit-Learn.</li>
-        <li>Conducted rigorous statistical validation: Confusion Matrices, Precision-Recall curves, ROC-AUC, and Cross-Validation.</li>
-        <li>Generated publication-grade analytical dashboards using Matplotlib and Seaborn for stakeholders.</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Scikit--Learn-18181b?style=flat-square&logo=scikitlearn&logoColor=white&labelColor=09090b" />
-        <img src="https://img.shields.io/badge/Pandas-18181b?style=flat-square&logo=pandas&logoColor=white&labelColor=09090b" />
-        <img src="https://img.shields.io/badge/Data%20Viz-18181b?style=flat-square&logoColor=white&labelColor=09090b" />
       </p>
     </td>
   </tr>
